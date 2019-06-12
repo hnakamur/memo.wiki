@@ -1,7 +1,7 @@
 # Prerequisites
 
 ```
-sudo apt install python3.7 python3.7-dev python3.7-venv
+sudo apt install python3.7 python3.7-dev python3.7-venv python3-venv
 ```
 
 # Set up virtual environment
